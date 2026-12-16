@@ -56,15 +56,22 @@ a {
     font-size: 14px;
     letter-spacing: 1px;
     color: #d4dce7;
-    padding-bottom: 10px;
+    padding: 10px;
     transition: 0.3s;
+    border: 2px solid #168cff;
 }
 
 .navbar ul li a:hover,
 .navbar ul li a.active {
-    color: #168cff;
+    color: #050d18;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #d4dce7;
+    background-color: #d0d8e3;
     border-bottom: 2px solid #168cff;
+    transform: scale(1.2);
 }
+
 
 
 .logo img {
@@ -80,7 +87,7 @@ a {
 }
 
 
-/* DISCIPLINE HERO */
+
 
 .discipline-hero {
     min-height: 370px;
@@ -123,7 +130,7 @@ a {
 }
 
 
-/* DISCIPLINE INTRO */
+/* DİSİPLİN İNTRO */
 
 .discipline-intro {
     text-align: center;
@@ -147,7 +154,7 @@ a {
 }
 
 
-/* DISCIPLINE DETAIL SECTIONS */
+
 
 .discipline-detail {
     display: flex;
@@ -164,8 +171,6 @@ a {
     flex-direction: row-reverse;
 }
 
-
-/* DISCIPLINE IMAGES */
 
 .discipline-image {
     width: 52%;
@@ -216,9 +221,6 @@ a {
     color: white;
 }
 
-
-/* DISCIPLINE TEXT */
-
 .discipline-info {
     flex: 1;
 }
@@ -240,9 +242,6 @@ a {
 
     margin-bottom: 16px;
 }
-
-
-/* DISCIPLINE TAGS */
 
 .discipline-tags {
     display: flex;
@@ -272,7 +271,7 @@ a {
 }
 
 
-/* BOTTOM BANNER */
+/* BALT KISIM */
 
 .discipline-bottom {
     text-align: center;

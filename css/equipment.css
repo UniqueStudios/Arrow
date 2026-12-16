@@ -57,15 +57,22 @@ a {
     font-size: 14px;
     letter-spacing: 1px;
     color: #d4dce7;
-    padding-bottom: 10px;
+    padding: 10px;
     transition: 0.3s;
+    border: 2px solid #168cff;
 }
 
 .navbar ul li a:hover,
 .navbar ul li a.active {
-    color: #168cff;
+    color: #050d18;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #d4dce7;
+    background-color: #d0d8e3;
     border-bottom: 2px solid #168cff;
+    transform: scale(1.2);
 }
+
 
 .equipment-hero {
     min-height: 470px;
@@ -110,7 +117,7 @@ a {
 }
 
 
-/* EQUIPMENT INTRO */
+/* EKİPMAN GİRİŞ */
 
 .equipment-intro {
     text-align: center;
@@ -138,7 +145,7 @@ a {
 }
 
 
-/* EQUIPMENT CATEGORIES */
+/* EKİPMAN KATEGORİ */
 
 .equipment-categories {
     padding: 45px 4% 70px;
@@ -165,7 +172,7 @@ a {
 }
 
 
-/* CARD IMAGES */
+/* KARD SİMGE */
 
 .equipment-card-image {
     height: 230px;
@@ -201,7 +208,7 @@ a {
 
 
 
-/* CARD CONTENT */
+/* KART İÇERİK */
 
 .equipment-card-content {
     padding: 25px;
@@ -250,7 +257,7 @@ a {
 }
 
 
-/* ARROW COMPONENTS */
+/* OK BİLEŞEN */
 
 .equipment-detail {
     display: flex;
@@ -303,7 +310,7 @@ a {
 }
 
 
-/* COMPONENT LIST */
+/* BİLEŞEN LIST */
 
 .component-list {
     display: flex;
@@ -338,7 +345,7 @@ a {
 }
 
 
-/* ACCESSORIES */
+/* AKSESUAR */
 
 .accessories-section {
     padding: 65px 5%;
@@ -393,7 +400,7 @@ a {
 }
 
 
-/* BOTTOM BANNER */
+/* ALT KISIM */
 
 .equipment-bottom {
     text-align: center;
@@ -510,7 +517,7 @@ footer {
 }
 
 
-/* ACCESSORY BACKGROUND IMAGES */
+/* AKSESUAR ARKA */
 
 .accessory-item {
     position: relative;
@@ -530,7 +537,7 @@ footer {
     border: 1px solid #34475e;
 }
 
-/* Dark overlay */
+/* KARANLIK KISIM*/
 
 .accessory-item::before {
     content: "";
@@ -554,14 +561,14 @@ footer {
     );
 }
 
-/* Keep text above image */
+
 
 .accessory-item > * {
     position: relative;
     z-index: 1;
 }
 
-/* Individual images */
+
 
 .accessory-item:nth-child(1) {
     background-image: url("../images/sight.jpg");
