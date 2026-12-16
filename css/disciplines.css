@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #050d18;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    height: 100px;
+    width: 100%;
+    background: rgba(3, 10, 20, 0.96);
+    border-bottom: 1px solid #26374b;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 4%;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 290px;
+    height: 90px;
+    display: block;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 55px;
+}
+
+.navbar ul li a {
+    font-size: 14px;
+    letter-spacing: 1px;
+    color: #d4dce7;
+    padding-bottom: 10px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+    color: #168cff;
+    border-bottom: 2px solid #168cff;
+}
+
+
+.logo img {
+    width: 290px;
+    height: auto;
+    display: block;
+}
+
+.footer-logo img {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+
+/* DISCIPLINE HERO */
+
+.discipline-hero {
+    min-height: 370px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 10, 20, 0.95),
+            rgba(3, 10, 20, 0.45)
+        ),
+        url("../images/hero-archer.webp");
+
+    background-size: cover;
+    background-position: center 40%;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px 8%;
+    border-bottom: 1px solid #34475e;
+}
+
+.discipline-hero-content {
+    max-width: 650px;
+}
+
+.discipline-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 6vw, 75px);
+    font-style: italic;
+    line-height: 0.95;
+    margin-top: 30px;
+}
+
+.discipline-hero p {
+    color: #c2cedd;
+    margin-top: 25px;
+    letter-spacing: 1px;
+    line-height: 1.7;
+}
+
+
+/* DISCIPLINE INTRO */
+
+.discipline-intro {
+    text-align: center;
+    padding: 65px 10% 45px;
+}
+
+.discipline-intro h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 4px;
+    font-style: italic;
+}
+
+.discipline-intro p {
+    max-width: 650px;
+    margin: 20px auto 0;
+
+    color: #aab6c5;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* DISCIPLINE DETAIL SECTIONS */
+
+.discipline-detail {
+    display: flex;
+    align-items: center;
+    gap: 6%;
+
+    padding: 55px 6%;
+    border-top: 1px solid #26374b;
+
+    min-height: 400px;
+}
+
+.discipline-detail.reverse {
+    flex-direction: row-reverse;
+}
+
+
+/* DISCIPLINE IMAGES */
+
+.discipline-image {
+    width: 52%;
+    height: 320px;
+
+    position: relative;
+    overflow: hidden;
+
+    border: 1px solid #46576a;
+    flex-shrink: 0;
+}
+
+.discipline-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s;
+}
+
+.discipline-image:hover img {
+    transform: scale(1.05);
+}
+
+.discipline-image::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        transparent 55%,
+        rgba(3, 10, 20, 0.85)
+    );
+}
+
+.image-number {
+    position: absolute;
+    z-index: 2;
+
+    bottom: 18px;
+    left: 22px;
+
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: white;
+}
+
+
+/* DISCIPLINE TEXT */
+
+.discipline-info {
+    flex: 1;
+}
+
+.discipline-info h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+
+    font-size: 48px;
+    letter-spacing: 2px;
+
+    margin: 22px 0;
+}
+
+.discipline-info p {
+    color: #b7c3d1;
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin-bottom: 16px;
+}
+
+
+/* DISCIPLINE TAGS */
+
+.discipline-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+.discipline-tags span {
+    border: 1px solid #34516f;
+
+    color: #168cff;
+
+    padding: 8px 12px;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+
+    transition: 0.3s;
+}
+
+.discipline-tags span:hover {
+    background: #168cff;
+    color: white;
+    border-color: #168cff;
+}
+
+
+/* BOTTOM BANNER */
+
+.discipline-bottom {
+    text-align: center;
+
+    padding: 75px 20px;
+
+    background:
+        linear-gradient(
+            rgba(3, 10, 20, 0.88),
+            rgba(3, 10, 20, 0.95)
+        ),
+        url("../images/equipment.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    border-top: 1px solid #34475e;
+}
+
+.discipline-bottom h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    font-style: italic;
+    letter-spacing: 3px;
+}
+
+.discipline-bottom p {
+    color: #aab6c5;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.discipline-bottom .explore-btn {
+    margin-top: 28px;
+}
+
+
+footer {
+    border-top: 1px solid #34475e;
+    padding: 25px 4% 15px;
+}
+
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo > span {
+    font-size: 32px;
+    color: #168cff;
+}
+
+.footer-logo div {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-logo strong {
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+
+.footer-logo small {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #aab6c5;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #c3cedb;
+}
+
+.footer-links a:hover,
+.social-links a:hover {
+    color: #168cff;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    font-size: 12px;
+    color: #d1d9e3;
+}
+
+.footer-bottom {
+    border-top: 1px solid #26374b;
+    padding-top: 15px;
+
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 11px;
+    color: #aab6c5;
+}
