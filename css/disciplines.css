@@ -385,3 +385,20 @@ footer {
     font-size: 11px;
     color: #aab6c5;
 }
+
+.lib{
+    border-radius: 100%;
+    padding: 10px;
+    background-color: rgba(17, 24, 39, 1);
+    color: rgba(248, 250, 252, 1 );
+    border: 2px solid #283548;
+    border-color: #168cff;
+    margin: 10px;
+    transition: 0.4s;
+}
+
+.lib:hover{
+    color: #050d18;
+    background-color: #d0d8e3;
+    transform: translateY(-5px);
+}
