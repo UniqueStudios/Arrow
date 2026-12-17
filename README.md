@@ -4,7 +4,7 @@ name:Yusuf Baysal no:26120205018  field of study: computer engineering
 
 **ARROW**, okçuluk sporunu, disiplinlerini, ekipmanlarını ve tarihsel gelişimini tanıtmak amacıyla geliştirilmiş çok sayfalı bir web projesidir.
 
-uniquestudios.github.io/Arrow/
+https://uniquestudios.github.io/Arrow/
 
 ---
 
